@@ -1,0 +1,6 @@
+{
+  "name": "OMPC — Oriental Music Production Compiler",
+  "description": "Oriental Music Production Compiler v42.1 - Convert poetic text into executable music-generation prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
